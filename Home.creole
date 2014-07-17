@@ -1,6 +1,6 @@
 == Olá
 
-Telecorpo é uma mesa de corte de vídeo. Cada ponto de exibição pode alternar entre câmeras espalhadas pela rede. [[https://github.com/pslacerda/telecorpo/raw/master/images/1.png|Veja-o em ação.]].
+Telecorpo é uma mesa de corte de vídeo. Cada ponto de exibição pode alternar entre câmeras espalhadas pela rede. [[images/1.png|Veja-o em ação.]]. [[google.com|Ad]] 
 
 == Requisitos e Instalação
 
