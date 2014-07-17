@@ -43,8 +43,6 @@ python3 -m tc.producer
 Com um //viewer// aberto poderá alternar entre os fluxos de vídeo disponibilizados pelos //producers// da rede:
 
 {{{
-#!bash
-
 python3 -m tc.viewer
 }}}
 
