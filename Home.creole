@@ -12,8 +12,6 @@ Você precisará ter
 
 Para instalar execute a seguinte linha num terminal de comandos
 {{{
-#!bash
-
 wget -q -O - https://bitbucket.org/pslacerda/telecorpo/downloads/install.sh | sudo bash
 }}}
 
@@ -29,8 +27,6 @@ O Telecorpo é composto por três componentes, cada evento precisa de um //serve
 Apenas um //server// precisa ser aberto na linha de comandos:
 
 {{{
-#!bash
-
 python3 -m tc.server
 }}}
 
@@ -39,8 +35,6 @@ python3 -m tc.server
 Com um //producer// aberto poderá selecionar uma ou mais fontes de vídeo disponíveis antes de se registrar no //server//:
 
 {{{
-#!bash
-
 python3 -m tc.producer
 }}}
 
