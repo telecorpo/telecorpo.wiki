@@ -12,7 +12,7 @@ Você precisará ter
 
 Para instalar execute a seguinte linha num terminal de comandos
 {{{
-wget -q -O - https://bitbucket.org/pslacerda/telecorpo/downloads/install.sh | sudo bash
+wget -q -O - https://raw.githubusercontent.com/pslacerda/telecorpo/master/install.sh | sudo bash
 }}}
 
 
@@ -34,16 +34,8 @@ python3 -m tc.server
 
 Com um //producer// aberto poderá selecionar uma ou mais fontes de vídeo disponíveis antes de se registrar no //server//:
 
-{{{
-python3 -m tc.producer
-}}}
-
 {{https://bitbucket.org/repo/rR58BX/images/1265694128-producer.png|producer.png}}
 
 Com um //viewer// aberto poderá alternar entre os fluxos de vídeo disponibilizados pelos //producers// da rede:
-
-{{{
-python3 -m tc.viewer
-}}}
 
 {{https://bitbucket.org/repo/rR58BX/images/1871067996-viewer.png|viewer.png}}
