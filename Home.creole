@@ -30,7 +30,7 @@ Apenas um //server// precisa ser aberto na linha de comandos:
 python3 -m tc.server
 }}}
 
-**NOTA** Devido a erros de programação todos os //producers// devem ser abertos antes dos //viewers//, e os //viewers// não podem ser fechados até o fim da sessão.
+**NOTA** Todos os //producers// devem ser abertos antes dos //viewers//, e os //viewers// não podem ser fechados até o fim da sessão.
 
 Com um //producer// aberto poderá selecionar uma ou mais fontes de vídeo disponíveis antes de se registrar no //server//:
 
