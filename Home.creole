@@ -15,6 +15,8 @@ Para instalar execute a seguinte linha num terminal de comandos
 wget -q -O - https://raw.githubusercontent.com/pslacerda/telecorpo/master/install.sh | sudo bash
 }}}
 
+O programa estará disponível no Menu Iniciar, ou no comando {{{telecorpo}}}.
+
 
 == Guia de Uso
 
@@ -27,7 +29,7 @@ O Telecorpo é composto por três componentes, cada evento precisa de um //serve
 Apenas um //server// precisa ser aberto na linha de comandos:
 
 {{{
-python3 -m tc.server
+telecorpo server
 }}}
 
 **NOTA** Todos os //producers// devem ser abertos antes dos //viewers//, e os //viewers// não podem ser fechados até o fim da sessão.
