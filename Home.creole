@@ -6,7 +6,7 @@ Telecorpo é uma mesa de corte de vídeo. Cada ponto de exibição pode alternar
 
 Você precisará ter
 * Linux Mint 17 ou Ubuntu 14.04
-* Câmera Webcam ou Firewire® DV
+* Câmera USB/Webcam ou Firewire® DV
 * Dois ou mais computadores
 * Firewall desabilitado entre os computadores participantes
 
