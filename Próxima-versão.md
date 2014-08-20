@@ -1,5 +1,3 @@
-# Descrição
-
 O Telecorpo é uma suíte de ferramentas para captura e transmissão de vídeo desenvolvido nas disciplinas de Ivani Santana com o propósito de dança telemática.
 
 A suíte gira em torno de duas ferramentas principais:
