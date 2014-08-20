@@ -13,7 +13,7 @@ Demais ferramentas consumem eou exibem os fluxos registrados no index:
 # Problemas conhecidos
 
 * Pequena variedade de hardware suportado
-* Portas do firewall
+* Incompatibilidade com firewalls
 * https://github.com/pslacerda/telecorpo/issues
 
 # Hardware suportado
@@ -23,6 +23,8 @@ Demais ferramentas consumem eou exibem os fluxos registrados no index:
 * Dispositivos de captura USB sortidos
 
 # Exemplos
+
+Esses exemplos são um rápido mockup da funcionalidade
 
 Abre uma mesa de corte virtual conectada ao index
 
