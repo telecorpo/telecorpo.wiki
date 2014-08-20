@@ -43,8 +43,6 @@ Conecta um fluxo à uma webcam virtual para usar com o Pure Data e Skype
     sudo modprobe v4l2loopback video_nr=22
     telecorpo bridge --latency=30 rtsp://127.1.1.1:13371/video0 /dev/video22
 
-Conecta todos os fluxos do index a múltiplas webcams virtuais
-
 Transmite um fluxo ao vivo no Youtue
 
     telecorpo youtube --resolution=720p --bitrate=4000 --token=yourname.a1b2-c3d4-e5f6-g7h8 rtsp://127.0.0.3:13371/dv1394
