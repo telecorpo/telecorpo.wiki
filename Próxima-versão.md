@@ -4,12 +4,6 @@ A suíte gira em torno de duas ferramentas principais:
 * **broadcaster** disponibiliza dispositivos de captura de vídeo como fluxos RTSP
 * **index** mantém um registro dos broadcasters ativos na rede
 
-Demais ferramentas consumem eou exibem os fluxos registrados no index:
-* **dump** salva um fluxo num arquivo
-* **bridge** conecta os fluxos à uma webcam virtual
-* **switcher** mesa de corte virtual
-* **youtube** envia um fluxo ao vivo para o Youtube
-
 # Problemas conhecidos
 
 * Pequena variedade de hardware suportado
@@ -24,7 +18,6 @@ Demais ferramentas consumem eou exibem os fluxos registrados no index:
 # Exemplos
 
 Lista os dispositivos reconhecidos pelo broadcaster e inicia uma transmissão:
-
     $ telecorpo broadcaster --list
     video0     UVC video camera     v4l2src device=/dev/video0
     video1     UVC video camera     v4l2src device=/dev/video1
