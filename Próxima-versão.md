@@ -42,7 +42,7 @@ Lista os dispositivos reconhecidos pelo broadcaster e inicia uma transmissão:
 
 Abre uma mesa de corte virtual que alterna entre todos os fluxos registrados no index:
 
-    $ telecorpo swicher 10.0.0.1
+    $ telecorpo swicher --index 10.0.0.1
 
 Salva um fluxo num arquivo:
 
