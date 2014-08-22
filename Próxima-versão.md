@@ -14,6 +14,8 @@ A suíte gira em torno de duas ferramentas principais:
 
 * Dispositivos compatíveis com os drivers Video4Linux (ex. webcams)
 * Câmeras IEEE 1394 em modo DV
+* Webcams com suporte a H.264 integrado
+* Placas de captura DeckLink
 
 # Exemplos
 
