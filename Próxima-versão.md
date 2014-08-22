@@ -29,7 +29,7 @@ Lista os dispositivos reconhecidos pelo broadcaster e inicia uma transmissão:
     smpte      SMPTE color bars      videotestsrc is-live=true
     
     $ telecorpo broadcaster --devices desktop,fw1,video0 --index 10.0.0.1
-    Straming 3 sources...
+    Streaming 3 sources...
      rtsp://0.0.0.0:13371/desktop
      rtsp://0.0.0.0:13371/fw1
      rtsp://0.0.0.0:13371/video0
