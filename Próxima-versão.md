@@ -46,6 +46,6 @@ Conecta um fluxo à uma webcam virtual (para usar com o Pure Data ou Skype):
 
 Transmite um fluxo ao vivo no Youtube:
 
-    telecorpo youtube --resolution=720p --bitrate=4000 --token=yourname.a1b2-c3d4-e5f6-g7h8 --source rtsp://127.0.0.3:13371/dv1394
+    $ telecorpo youtube --resolution=720p --bitrate=4000 --token=yourname.a1b2-c3d4-e5f6-g7h8 --source rtsp://127.0.0.3:13371/dv1394
 
 
