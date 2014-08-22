@@ -20,6 +20,7 @@ A suíte gira em torno de duas ferramentas principais:
 # Exemplos
 
 Lista os dispositivos reconhecidos pelo broadcaster e inicia uma transmissão:
+
     $ telecorpo broadcaster --list
     video0     UVC video camera     v4l2src device=/dev/video0
     video1     UVC video camera     v4l2src device=/dev/video1
