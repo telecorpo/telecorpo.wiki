@@ -23,8 +23,6 @@ Demais ferramentas consumem eou exibem os fluxos registrados no index:
 
 # Exemplos
 
-Esses exemplos são um rápido mockup da funcionalidade.
-
 Lista os dispositivos reconhecidos pelo broadcaster e inicia uma transmissão:
 
     $ telecorpo broadcaster --list
