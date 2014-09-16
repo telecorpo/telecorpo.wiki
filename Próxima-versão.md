@@ -1,54 +1,56 @@
 O Telecorpo é uma suíte de ferramentas para captura e transmissão de vídeo em redes de baixa latência desenvolvido no [Grupo de Pesquisa Poéticas Tecnológicas](http://www.poeticatecnologica.ufba.br/).
 
-A suíte gira em torno de duas ferramentas principais:
-* **broadcaster** disponibiliza dispositivos de captura de vídeo como fluxos RTSP
-* **index** mantém um registro dos broadcasters ativos na rede
+O cenário típico de uso é um ou mais servidores RTSP (comando `telecorpo broadcast`) sendo consumido pelo VLC, QuickTime, MAX/MSP, ou outras ferramentas da suíte telecorpo.
+
+Ferramenta da suíte:
+* broadcast: captura vídeo de um ou mais dispositivos e os disponibiliza como fluxos RTSP
+* switcher: alterna entre vários fluxos RTSP
+* bridge: liga um fluxo RTSP em uma webcam falsa, para uso com Pure Data, Skype e etc.
+* dump: salva um fluxo RTSP num arquivo
+* youtube: transmite 
 
 # Problemas conhecidos
 
-* Pequena variedade de hardware suportado
-* Incompatibilidade com firewalls
+* Pequena variedade de hardware suportado/testado
 * https://github.com/pslacerda/telecorpo/issues
 
 # Hardware suportado
 
-* Dispositivos compatíveis com os drivers Video4Linux (ex. webcams)
+* Dispositivos abrangidos pelos drivers Video4Linux (ex. webcams, etc, v4l2loopback)
 * Câmeras IEEE 1394 em modo DV
-* Webcams com suporte a H.264 integrado no hardware
-* Placas de captura DeckLink
+* GStreamer video source elements/bins quaisquer
 
 # Exemplos
 
-Lista os dispositivos reconhecidos pelo broadcaster e inicia uma transmissão:
-
-    $ telecorpo broadcaster --list
+### lista os dispositivos de captura encontrados em uma máquina
+    $ telecorpo broadcast
     video0     UVC video camera     v4l2src device=/dev/video0
     video1     UVC video camera     v4l2src device=/dev/video1
     fw1        Sony HVR-1000        dv1394src ! dvdemux ! dvdec
     desktop    Desktop              ximagesrc
-    smpte      SMPTE color bars      videotestsrc is-live=true
-    
-    $ telecorpo broadcaster --devices desktop,fw1,video0 --index 10.0.0.1
-    Streaming 3 sources...
-     rtsp://0.0.0.0:13371/desktop
-     rtsp://0.0.0.0:13371/fw1
-     rtsp://0.0.0.0:13371/video0
+    smpte      SMPTE color bars     videotestsrc is-live=true
 
-Abre uma mesa de corte virtual que alterna entre todos os fluxos registrados no index:
+### disponibiliza vários fluxos na rede
+    # João em 10.0.1.1 inicia 2 fluxos
+    $ telecorpo broadcast -d video1 fw1
+    Serving video at...
+      rtsp://0.0.0.0:13371/video1
+      rtsp://0.0.0.0:13371/fw1
 
-    $ telecorpo swicher --index 10.0.0.1
+    # Lucas em 10.0.2.1 inicia 1 fluxos
+    $ telecorpo broadcast -d fw1
+    Serving video at...
+      rtsp://0.0.0.0:13371/fw1
 
-Salva um fluxo num arquivo:
+### mesa de corte alternando entre dois fluxos
+    $ telecorpo switcher -s rtsp://10.0.1.1:13371/fw1 -s rtsp://10.0.2.1:13371/fw1
 
-    $ telecorpo dump --source rtsp://10.0.0.2:13371/video1 --output output.mp4
+### salva um fluxo num arquivo
+    $ telecorpo dump -s rtsp://10.0.1.1:13371/fw1 -o backup.mp4
 
-Conecta um fluxo à uma webcam virtual (para usar com o Pure Data ou Skype):
-
+### recebe um fluxo numa webcam virtual (para usar com Pure Data ou Skype) 
     $ sudo modprobe v4l2loopback video_nr=31
-    $ telecorpo bridge --latency=30 --source rtsp://127.1.1.1:13371/video0 --output /dev/video31
+    $ telecorpo bridge -s rtsp://10.0.1.1:13371/fw1 -o /dev/video31
 
-Transmite um fluxo ao vivo no Youtube:
-
-    $ telecorpo youtube --resolution=720p --bitrate=4000 --token=yourname.a1b2-c3d4-e5f6-g7h8 --source rtsp://127.0.0.3:13371/dv1394
-
-
+### transmite um fluxo para o Youtube ao vivo
+    $ telecorpo youtube -r 720p -b 4000 -t yourname.a1b2-c3d4-e5f6-g7h8 -s rtsp://10.0.1.1:13371/fw1
