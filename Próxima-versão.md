@@ -40,9 +40,6 @@ youtube | envia um fluxo para o Youtube Live
 ### mesa de corte alternando entre dois fluxos
     $ telecorpo switcher -s rtsp://10.0.1.1:13371/fw1 -s rtsp://10.0.2.1:13371/fw1
 
-### salva um fluxo num arquivo
-    $ telecorpo dump -s rtsp://10.0.1.1:13371/fw1 -o backup.mp4
-
 ### recebe um fluxo numa webcam virtual (para usar com Pure Data ou Skype) 
     $ sudo modprobe v4l2loopback video_nr=31
     $ telecorpo bridge -s rtsp://10.0.1.1:13371/fw1 -o /dev/video31
