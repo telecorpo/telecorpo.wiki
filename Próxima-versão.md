@@ -7,7 +7,7 @@ As ferramentas são independentes entre si, podendo serem usadas individual e se
 comando | descrição
 --------|----------
 broadcast | captura vídeo e os disponibiliza como fluxos RTSP
-switcher | alterna entre fluxos RTSP
+switcher | alterna a visualização entre fluxos RTSP
 bridge | recebe um fluxo em uma webcam falsa para usar com Pure Data, Skype, etc
 youtube | envia um fluxo para o Youtube Live
 
