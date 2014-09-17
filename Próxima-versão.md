@@ -2,7 +2,7 @@ Telecorpo é uma suíte de ferramentas para captura e transmissão de vídeo em 
 
 Outras ferramentas similares utilizadas para arte em rede são [Arthron](http://gtavcs.lavid.ufpb.br/downloads/), [UltraGrid](www.ultragrid.cz) e [LOLA](http://www.conservatorio.trieste.it/artistica/lola-project/lola-low-latency-audio-visual-streaming-system).
 
-As ferramentas são independentes entre si, podendo serem usadas individual e separadamente. Por exemplo, pode-se utilizar o comando `telecorpo switcher ...` como mesa de corte para quaisquer fluxos RTSP, não apenas os oriundos do Telecorpo. Da mesma maneira, um fluxo disponibilizado pelo `telecorpo broadcast ...` pode ser assitido no VLC, QuickTime Player ou Max/MSP.
+As ferramentas são independentes entre si, podendo serem usadas individual e separadamente. Por exemplo, pode-se utilizar o comando `telecorpo switcher` como mesa de corte para quaisquer fluxos RTSP, não apenas os oriundos do Telecorpo. Da mesma maneira, um fluxo disponibilizado pelo `telecorpo broadcast` pode ser assitido no VLC, QuickTime Player ou Max/MSP.
 
 comando | descrição
 --------|----------
