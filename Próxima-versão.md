@@ -8,7 +8,7 @@ comando | descrição
 --------|----------
 broadcast | captura vídeo e os disponibiliza como fluxos RTSP
 switcher | alterna entre fluxos RTSP
-bridge | recebe um fluxo em uma webcam falsa para usar com Pure Data, Skype e etc
+bridge | recebe um fluxo em uma webcam falsa para usar com Pure Data, Skype, etc
 youtube | envia um fluxo para o Youtube Live
 
 # Hardware suportado
