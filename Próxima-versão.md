@@ -1,27 +1,22 @@
-O Telecorpo é uma suíte de ferramentas para captura e transmissão de vídeo em redes de baixa latência desenvolvido no [Grupo de Pesquisa Poéticas Tecnológicas](http://www.poeticatecnologica.ufba.br/).
+Telecorpo é uma suíte de ferramentas para captura e transmissão de vídeo em redes de baixa latência desenvolvido no [Grupo de Pesquisa Poéticas Tecnológicas](http://www.poeticatecnologica.ufba.br/) com o propósito de telepresença na arte em rede, especialmente dança telemática.
 
-O cenário típico de uso é um ou mais servidores RTSP (comando `telecorpo broadcast`) sendo consumido pelo VLC, QuickTime, MAX/MSP, ou outras ferramentas da suíte telecorpo.
+Outras ferramentas similares utilizadas para arte em rede são [Arthron](http://gtavcs.lavid.ufpb.br/downloads/), [UltraGrid](www.ultragrid.cz) e [LOLA](http://www.conservatorio.trieste.it/artistica/lola-project/lola-low-latency-audio-visual-streaming-system).
 
-Ferramenta da suíte:
-* broadcast: captura vídeo de um ou mais dispositivos e os disponibiliza como fluxos RTSP
-* switcher: alterna entre vários fluxos RTSP
-* bridge: liga um fluxo RTSP em uma webcam falsa, para uso com Pure Data, Skype e etc.
-* dump: salva um fluxo RTSP num arquivo
-* youtube: transmite 
+As ferramentas são independentes entre si, podendo serem usadas individual e separadamente. Por exemplo, pode-se utilizar o comando `telecorpo switcher ...` como mesa de corte para quaisquer fluxos RTSP, não apenas os oriundos do Telecorpo. Da mesma maneira, um fluxo de vídeo disponibilizado pelo `telecorpo broadcast ...` pode ser assitido no VLC, QuickTime Player ou Max/MSP.
 
-# Problemas conhecidos
-
-* Pequena variedade de hardware suportado/testado
-* https://github.com/pslacerda/telecorpo/issues
+comando | descrição
+--------|----------
+broadcast | captura vídeo e os disponibiliza como fluxos RTSP
+switcher | alterna entre fluxos RTSP
+bridge | recebe um fluxo em uma webcam falsa para usar com Pure Data, Skype e etc
+youtube | envia um fluxo para o Youtube Live
 
 # Hardware suportado
-
 * Dispositivos abrangidos pelos drivers Video4Linux (ex. webcams, etc, v4l2loopback)
 * Câmeras IEEE 1394 em modo DV
 * GStreamer video source elements/bins quaisquer
 
 # Exemplos
-
 ### lista os dispositivos de captura encontrados em uma máquina
     $ telecorpo broadcast
     video0     UVC video camera     v4l2src device=/dev/video0
