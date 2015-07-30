@@ -1,9 +1,11 @@
+# Telecorpo
+
 Este é produto de uma pesquisa em andamento iniciada pouco após o [EVD58](http://www.mapad2.ufba.br/site/destaques/danca-telematica-embodied-in-varios-darmstadt58) no [Grupo de Pesquisa Poéticas Tecnológicas](http://www.poeticatecnologica.ufba.br/site/), desenvolvido por [Pedro lacerda](http://lattes.cnpq.br/8338596525330907) sobre orientação da professora [Ivani Santana](http://ivanisantana.net/).
 
 
 # Introdução
 
-Telecorpo é mais uma ferramenta para transmissão de vídeo pela internet ou rede local. Se distingue pela boa tolerância à perda de pacotes, compatibilidade com programas artísticos, como [Pure Data](http://puredata.info/) e  [Max/MSP/Jitter](http://cycling74.com/products/max/) e por transmitir eventos multi-câmera ao vivo pelo [Youtube](https://www.youtube.com/). Pode ser entendida como uma mesa de corte, onde cada ponto de exibição pode alternar entre câmeras espalhadas pela rede. Outras ferramentas para transmissão de vídeo são [LoLa](http://www.conservatorio.trieste.it/artistica/lola-project/lola-low-latency-audio-visual-streaming-system), [Open Broadcaster Software](https://obsproject.com), [Arthron](http://gtavcs.lavid.ufpb.br/downloads/), etc.
+Telecorpo é mais uma ferramenta para transmissão de vídeo pela internet ou rede local. Se distingue pela boa tolerância à perda de pacotes, compatibilidade com programas artísticos, como [Pure Data](http://puredata.info/) e  [Max/MSP/Jitter](http://cycling74.com/products/max/) e por transmitir eventos multi-câmera ao vivo pelo [Youtube](https://www.youtube.com/). Pode ser entendida como uma mesa de corte onde cada ponto de exibição pode alternar entre câmeras espalhadas pela rede. Outras ferramentas para transmissão de vídeo são [LoLa](http://www.conservatorio.trieste.it/artistica/lola-project/lola-low-latency-audio-visual-streaming-system), [Open Broadcaster Software](https://obsproject.com), [Arthron](http://gtavcs.lavid.ufpb.br/downloads/), etc.
 
 Exceto para o Youtube, Telecorpo é incapaz de transmitir áudio, para isto tente  [JackTrip](https://ccrma.stanford.edu/groups/soundwire/software/jacktrip/), [NetJack](http://netjack.sourceforge.net/), etc.
 
@@ -19,7 +21,8 @@ A potência dos computadores também impacta no atraso porque exige um trabalho 
 
 Em 27 e 28 de Setembro de 2014 foi utilizado no espetáculo de dança telemática Personare, apresentado em simultâneo e ao vivo entre Brasil, Chile e Portugal. [Mais](http://www.fmh.utl.pt/pt/noticias/fmh-e-noticia/item/2203-espetaculo-de-danca-personare-embodied-in-varios-darmstadt-58-dias-27-e-28-de-setembro-de-2014-na-fmh) [informações](http://www.anillaculturalmac.cl/es/eventos/personare_embodied_in_varios_darmstadt58_danza_telematica) [aqui](http://www.cultura.ba.gov.br/2014/09/24/espetaculo-de-danca-telematico-personare/). A transmissão ao vivo pelo Youtube ocorreu [neste link](http://youtu.be/r64rytEinE0?t=1h4m31s) (sem áudio por motivos terceiros).
 
-[[images/1.png|ilustração]]
+![ilustração](https://raw.githubusercontent.com/wiki/pslacerda/telecorpo/images/1.png)
+
 
 # Requisitos e Instalação
 
