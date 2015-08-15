@@ -1,0 +1,11 @@
+
+seqdiag {
+	=== registro das câmeras === 
+	"tc.server\n10.0.0.1" <- "tc.producer\n10.0.0.2" [label = "video0 video1 fw0"];
+	
+	=== consultas periódicas (~200ms) ===
+	"tc.server\n10.0.0.1" ->  "tc.producer\n10.0.0.2" [label = "rtsp://10.0.0.2/fw0\nOPTIONS * RTSP/1.0"];
+	"tc.server\n10.0.0.1" <-- "tc.producer\n10.0.0.2" [label = "RTSP/1.0 200 OK"];
+	
+	"tc.server\n10.0.0.1" ->  "tc.producer\n10.0.0.2" [label = "rtsp://10.0.0.2/fw0\nOPTIONS * RTSP/1.0", failed];
+}
