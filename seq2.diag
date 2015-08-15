@@ -1,0 +1,9 @@
+
+seqdiag {
+	"tc.server\n192.168.10.10" <-  "tc.viewer\n192.168.20.20" [label = "*"];
+	"tc.server\n192.168.10.10" --> "tc.viewer\n192.168.20.20" [label = "video0"];
+	"tc.server\n10.0.0.1" <-- "tc.producer\n10.0.0.2" [label = "RTSP/1.0 200 OK"];
+	"tc.viewer\n10.0.0.3" <- "tc.server\n10.0.0.1" [label =
+	
+	"tc.server\n10.0.0.1" ->  "tc.producer\n10.0.0.2" [label = "rtsp://10.0.0.2/fw0\nOPTIONS * RTSP/1.0", failed];
+}
