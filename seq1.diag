@@ -1,5 +1,7 @@
 
 seqdiag {
+	activation = none;
+
 	=== registro das câmeras === 
 	"tc.server\n10.0.0.1" <- "tc.producer\n10.0.0.2" [label = "video0 video1 fw0"];
 	

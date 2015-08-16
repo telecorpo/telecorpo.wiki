@@ -1,9 +1,11 @@
 
 seqdiag {
+    activation = none;
+
 	"tc.server\n192.168.10.10" <-  "tc.viewer\n192.168.20.20" [label = "*"];
 	"tc.server\n192.168.10.10" --> "tc.viewer\n192.168.20.20" [label = "192.168.66.66 video0 fw0"];
 
-    ... nova câmera adicionada ...
+    === novo producer adicionado ===
 	"tc.server\n192.168.10.10" <- "tc.viewer\n192.168.20.20" [label = "*"];
 	"tc.server\n192.168.10.10" --> "tc.viewer\n192.168.20.20" [label = "192.168.66.66 video0 fw0\n192.168.77.77 video0"];
 }
